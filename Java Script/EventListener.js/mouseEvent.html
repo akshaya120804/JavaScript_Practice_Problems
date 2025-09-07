@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>Event Listener</title>
+    </head>
+    <body>
+        <button id="sj">Shall we Get !</button>
+
+        <script>
+            let btn = document.getElementById('sj');
+            btn.addEventListener('click', () => {
+                btn.textContent = 'Opps I dont have';
+                console.log('clicked');
+            });
+
+            btn.addEventListener('mouseover', () => {
+                btn.textContent = 'I am going to get';
+                console.log('hover');
+            });
+
+            btn.addEventListener('mouseout', () => {
+                btn.textContent = 'Yes I got it !';
+                console.log('mouse out');
+            });
+
+        </script>
+    </body>
+</html>

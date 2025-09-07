@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <title>
+            Akshaya
+        </title>
+        <body>
+            <h1 id = "head">I am Akshaya</h1>
+            <div id = 'box'>
+
+            </div>
+        </body>
+        <script>
+            console.log(document); // full cotent
+            console.log(document.title); // title alone
+        </script>
+        <script>
+            let element = document.getElementById('head');
+            console.log(element)// h1 id
+            console.log(element.textContent) // shows h1 content
+            element.textContent +=' Welcome to lean JS !'
+            console.log(element.textContent) // Shows added content
+
+            /* let element1 = document.getElementById('12');
+            console.log(element1)// null
+            console.log(element1.textContent)  // gives error
+            */
+
+            let element2 = document.getElementById('box');
+            console.log(element2)// null
+            console.log(element2.textContent)
+           
+            element2.className = 'BodyClass'; // adds a class in div in html code
+            element2.innerHTML = '<p>Hii Hello !</p>'; // adds html content to div tag
+            element2.style.color = 'pink';
+            element2.style.backgroundColor = 'grey';
+            element2.textContent +=' Welcome to lean JS !';
+           
+            console.log(element2.textContent) // show added content
+
+            let ele = document.getElementsByTagName('h1')//gives all p tag in the form of array
+            console.log(ele) // gives collections
+            console.log(ele[0])//gives paticular line
+            let ele1 = document.querySelector('h1') // gives 1st occurance
+            console.log(ele1)
+
+            let  para = document.createElement('p') // creates new para
+            para.textContent = " I am learning"
+            para.id='pid';
+            //element.prepend(para) // add at first
+
+            element.append(para) // add at last 
+            console.log(para)
+
+        </script>
+       
+    </head>
+</html>
